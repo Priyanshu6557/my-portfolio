@@ -1,59 +1,40 @@
+
 import React from "react";
 import { createRoot } from "react-dom/client";
 import {
-  Github,
-  Linkedin,
-  Mail,
-  ArrowUpRight,
-  Code2,
-  BrainCircuit,
-  Laptop,
-  Sparkles,
-  GraduationCap,
-  BriefcaseBusiness,
-  FolderGit2,
-  Award,
-  MapPin
+  Github, Linkedin, Mail, ArrowUpRight, Code2, BrainCircuit,
+  Laptop, Sparkles, GraduationCap, Award, MapPin
 } from "lucide-react";
-
 import "./style.css";
 
 const skills = {
   Languages: ["Java", "JavaScript", "Python", "C", "HTML", "CSS"],
   Frontend: ["React.js", "Responsive UI", "Chart.js"],
   Backend: ["Node.js", "Express.js", "Django", "REST APIs", "Socket.io"],
-  "Database & Tools": [
-    "MongoDB",
-    "MySQL",
-    "Firebase",
-    "Git",
-    "GitHub"
-  ]
+  "Database & Tools": ["MongoDB", "MySQL", "Firebase", "Git", "GitHub"]
 };
 
 const projects = [
   {
     name: "Hospital Connect",
     tag: "Healthcare Platform",
-    desc: "A healthcare platform concept focused on making essential patient and hospital information easier to access.",
+    desc: "A healthcare web platform designed to make hospital and patient-related services easier to access through a user-friendly interface.",
     stack: ["Web Development"],
     icon: "✚",
-    live: "https://hospital-connect-frontend.onrender.com/",
-    github: null
+    live: "https://hospital-connect-frontend.onrender.com/"
   },
   {
     name: "Language Translator",
     tag: "Web Utility",
-    desc: "A browser-based translation interface built with core web technologies and a clean, simple user experience.",
+    desc: "A browser-based language translation tool with a clean interface for translating text between languages.",
     stack: ["HTML", "CSS", "JavaScript"],
     icon: "文",
-    live: "https://language-translator-neon.vercel.app/",
-    github: null
+    live: "https://language-translator-neon.vercel.app/"
   },
   {
     name: "Personal Portfolio",
     tag: "Portfolio Website",
-    desc: "A responsive and animated portfolio website showcasing development skills, projects, internship experience and learning journey.",
+    desc: "A modern, responsive and animated portfolio showcasing my skills, projects, internship experience and learning journey.",
     stack: ["React", "Vite", "JavaScript", "CSS3"],
     icon: "⌘",
     live: "https://my-portfolio-tau-ten-21.vercel.app/",
@@ -113,25 +94,17 @@ const certificates = [
 
 function AnimatedDeveloper() {
   return (
-    <div
-      className="scene"
-      aria-label="Animated cartoon developer working at a laptop"
-    >
+    <div className="scene" aria-label="Animated cartoon developer working at a laptop">
       <div className="scene-halo"></div>
       <div className="orbit orbit1"></div>
       <div className="orbit orbit2"></div>
 
       <div className="floating code-float">{`{ }`}</div>
-
-      <div className="floating ai-float">
-        AI <Sparkles size={15} />
-      </div>
-
+      <div className="floating ai-float">AI <Sparkles size={15}/></div>
       <div className="floating js-float">JS</div>
 
       <div className="character">
         <div className="hair"></div>
-
         <div className="head">
           <i className="ear left"></i>
           <i className="ear right"></i>
@@ -144,7 +117,6 @@ function AnimatedDeveloper() {
         </div>
 
         <div className="neck"></div>
-
         <div className="body">
           <i className="drawstring one"></i>
           <i className="drawstring two"></i>
@@ -157,11 +129,10 @@ function AnimatedDeveloper() {
         <div className="laptop">
           <div className="screen">
             <span>const</span> <b>future</b> = <em>"code"</em>;
-            <br />
+            <br/>
             <small>buildSomething();</small>
             <div className="typing-cursor"></div>
           </div>
-
           <div className="laptop-base"></div>
         </div>
       </div>
@@ -186,9 +157,7 @@ function Header() {
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a className="nav-contact" href="#contact">
-          Contact ↗
-        </a>
+        <a className="nav-contact" href="#contact">Contact ↗</a>
       </nav>
     </header>
   );
@@ -197,11 +166,9 @@ function Header() {
 function App() {
   return (
     <>
-      <Header />
+      <Header/>
 
       <main>
-        {/* HERO SECTION */}
-
         <section className="hero section" id="home">
           <div className="hero-text">
             <div className="eyebrow">
@@ -211,9 +178,9 @@ function App() {
 
             <h1>
               Hey, I'm <span className="gradient">Priyanshu</span>
-              <br />
+              <br/>
               I make ideas
-              <br />
+              <br/>
               work on the web<span className="blue">.</span>
             </h1>
 
@@ -224,7 +191,7 @@ function App() {
 
             <div className="hero-actions">
               <a className="button primary" href="#projects">
-                Explore my work <ArrowUpRight size={17} />
+                Explore my work <ArrowUpRight size={17}/>
               </a>
 
               <a className="button outline" href="#contact">
@@ -233,49 +200,33 @@ function App() {
             </div>
 
             <div className="social-row">
-              <a
-                href="https://github.com/Priyanshu6557"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <Github size={17} /> GitHub ↗
+              <a href="https://github.com/Priyanshu6557"
+                 target="_blank" rel="noopener noreferrer">
+                <Github size={17}/> GitHub ↗
               </a>
 
-              <a
-                href="https://www.linkedin.com/in/priyanshu-sonker-b1374a332/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <Linkedin size={17} /> LinkedIn ↗
+              <a href="https://www.linkedin.com/in/priyanshu-sonker-b1374a332/"
+                 target="_blank" rel="noopener noreferrer">
+                <Linkedin size={17}/> LinkedIn ↗
               </a>
 
-              <span>
-                <MapPin size={15} /> Lucknow, India
-              </span>
+              <span><MapPin size={15}/> Lucknow, India</span>
             </div>
           </div>
 
-          <AnimatedDeveloper />
+          <AnimatedDeveloper/>
         </section>
-
-        {/* ABOUT SECTION */}
 
         <section className="section" id="about">
           <div className="section-title">
             <span className="kicker">A LITTLE ABOUT ME</span>
-            <h2>
-              Curious mind. <span className="gradient">Builder's heart.</span>
-            </h2>
+            <h2>Curious mind. <span className="gradient">Builder's heart.</span></h2>
           </div>
 
           <div className="info-grid">
             <article className="info-card">
-              <div className="iconbox">
-                <GraduationCap />
-              </div>
-
+              <div className="iconbox"><GraduationCap/></div>
               <h3>My journey</h3>
-
               <p>
                 I'm pursuing B.Tech in Computer Science & Engineering
                 (AI & ML). I enjoy turning ideas into practical web
@@ -284,12 +235,8 @@ function App() {
             </article>
 
             <article className="info-card">
-              <div className="iconbox">
-                <BrainCircuit />
-              </div>
-
+              <div className="iconbox"><BrainCircuit/></div>
               <h3>What I'm exploring</h3>
-
               <p>
                 Modern frontend development, backend fundamentals,
                 databases, real-time applications and the intersection
@@ -298,55 +245,38 @@ function App() {
             </article>
 
             <article className="info-card">
-              <div className="iconbox">
-                <Code2 />
-              </div>
-
+              <div className="iconbox"><Code2/></div>
               <h3>My approach</h3>
-
               <p>
-                Learn by building, stay curious, collaborate with
-                others and keep improving one project at a time.
+                Learn by building, stay curious, collaborate with others
+                and keep improving one project at a time.
               </p>
             </article>
           </div>
         </section>
 
-        {/* SKILLS SECTION */}
-
         <section className="section" id="skills">
           <div className="section-title">
             <span className="kicker">MY TECH TOOLKIT</span>
-
-            <h2>
-              Skills I'm <span className="gradient">working with</span>
-            </h2>
+            <h2>Skills I'm <span className="gradient">working with</span></h2>
           </div>
 
           <div className="skills-grid">
             {Object.entries(skills).map(([group, items]) => (
               <article className="skill-card" key={group}>
                 <h3>{group}</h3>
-
                 <div className="pills">
-                  {items.map((item) => (
-                    <span key={item}>{item}</span>
-                  ))}
+                  {items.map(item => <span key={item}>{item}</span>)}
                 </div>
               </article>
             ))}
           </div>
         </section>
 
-        {/* EXPERIENCE SECTION */}
-
         <section className="section" id="experience">
           <div className="section-title">
             <span className="kicker">LEARNING IN THE REAL WORLD</span>
-
-            <h2>
-              Experience & <span className="gradient">internships</span>
-            </h2>
+            <h2>Experience & <span className="gradient">internships</span></h2>
           </div>
 
           <div className="timeline">
@@ -359,14 +289,11 @@ function App() {
                     <h3>{item.company}</h3>
                     <p>{item.role}</p>
                   </div>
-
                   <span className="date">{item.date}</span>
                 </div>
 
                 <ul>
-                  {item.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
+                  {item.points.map(point => <li key={point}>{point}</li>)}
                 </ul>
 
                 {i === 0 && (
@@ -376,7 +303,7 @@ function App() {
                     </span>
 
                     <div className="internship-project-grid">
-                      {internshipProjects.map((p) => (
+                      {internshipProjects.map(p => (
                         <div className="mini-project" key={p.name}>
                           <h4>{p.name}</h4>
                           <p>{p.desc}</p>
@@ -391,19 +318,12 @@ function App() {
           </div>
         </section>
 
-        {/* PROJECTS SECTION */}
-
         <section className="section" id="projects">
           <div className="section-title">
             <span className="kicker">SELECTED WORK</span>
-
-            <h2>
-              Projects that <span className="gradient">make ideas real</span>
-            </h2>
-
+            <h2>Projects that <span className="gradient">make ideas real</span></h2>
             <p className="section-sub">
-              Personal and practice projects. Internship work is listed
-              separately above.
+              Personal and practice projects. Internship work is listed separately above.
             </p>
           </div>
 
@@ -412,46 +332,37 @@ function App() {
               <article className="project-card" key={p.name}>
                 <div className={`project-visual visual-${i + 1}`}>
                   <div className="visual-grid"></div>
-
                   <span className="visual-symbol">{p.icon}</span>
-
                   <span className="visual-tag">{p.tag}</span>
                 </div>
 
                 <div className="project-content">
                   <span className="project-tag">{p.tag}</span>
-
                   <h3>{p.name}</h3>
-
                   <p>{p.desc}</p>
 
                   <div className="stack">
-                    {p.stack.map((s) => (
-                      <span key={s}>{s}</span>
-                    ))}
+                    {p.stack.map(s => <span key={s}>{s}</span>)}
                   </div>
 
-                  {/* PROJECT LINKS */}
-
-                  <div className="project-links">
+                  <div className="project-actions">
                     <a
+                      className="project-link"
                       href={p.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="project-btn"
                     >
-                      Live Demo <ArrowUpRight size={16} />
+                      Live Demo <ArrowUpRight size={15}/>
                     </a>
 
                     {p.github && (
                       <a
+                        className="project-link secondary"
                         href={p.github}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="project-btn github-btn"
                       >
-                        <Github size={16} />
-                        GitHub <ArrowUpRight size={16} />
+                        <Github size={15}/> GitHub <ArrowUpRight size={15}/>
                       </a>
                     )}
                   </div>
@@ -461,112 +372,72 @@ function App() {
           </div>
         </section>
 
-        {/* EDUCATION SECTION */}
-
         <section className="section" id="education">
           <div className="section-title">
             <span className="kicker">EDUCATION</span>
-
-            <h2>
-              Building my <span className="gradient">foundation</span>
-            </h2>
+            <h2>Building my <span className="gradient">foundation</span></h2>
           </div>
 
           <div className="education-list">
             <article className="education-card">
-              <div className="iconbox">
-                <GraduationCap />
-              </div>
-
+              <div className="iconbox"><GraduationCap/></div>
               <div>
-                <h3>
-                  B.Tech — Computer Science & Engineering (AI & ML)
-                </h3>
-
-                <p>
-                  Ambalika Institute of Management and Technology, Lucknow
-                </p>
-
+                <h3>B.Tech — Computer Science & Engineering (AI & ML)</h3>
+                <p>Ambalika Institute of Management and Technology, Lucknow</p>
                 <span>2024 – 2028</span>
               </div>
             </article>
 
             <article className="education-card">
-              <div className="iconbox">
-                <Laptop />
-              </div>
-
+              <div className="iconbox"><Laptop/></div>
               <div>
                 <h3>Intermediate & High School</h3>
-
                 <p>New Standard Public School, Raebareli</p>
-
                 <span>2021 – 2024</span>
               </div>
             </article>
           </div>
         </section>
 
-        {/* CERTIFICATES SECTION */}
-
         <section className="section" id="certificates">
           <div className="section-title">
             <span className="kicker">ALWAYS LEARNING</span>
-
-            <h2>
-              Certifications & <span className="gradient">training</span>
-            </h2>
+            <h2>Certifications & <span className="gradient">training</span></h2>
           </div>
 
           <div className="cert-grid">
-            {certificates.map((c) => (
+            {certificates.map(c => (
               <div className="cert-card" key={c}>
-                <Award size={19} />
+                <Award size={19}/>
                 <span>{c}</span>
               </div>
             ))}
           </div>
         </section>
 
-        {/* CONTACT SECTION */}
-
         <section className="section contact-section" id="contact">
           <div className="contact-panel">
             <div>
               <span className="kicker">HAVE AN IDEA OR OPPORTUNITY?</span>
-
-              <h2>
-                Let's create something <span className="gradient">great.</span>
-              </h2>
-
-              <p>
-                Always open to connecting, learning and collaborating.
-              </p>
+              <h2>Let's create something <span className="gradient">great.</span></h2>
+              <p>Always open to connecting, learning and collaborating.</p>
             </div>
 
             <a className="button primary" href="mailto:psonker050@gmail.com">
-              <Mail size={17} /> Email me ↗
+              <Mail size={17}/> Email me ↗
             </a>
           </div>
 
           <div className="contact-links">
-            <a href="mailto:psonker050@gmail.com">
-              psonker050@gmail.com
-            </a>
+            <a href="mailto:psonker050@gmail.com">psonker050@gmail.com</a>
 
-            <a
-              href="https://github.com/Priyanshu6557"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://github.com/Priyanshu6557"
+               target="_blank" rel="noopener noreferrer">
               GitHub ↗
             </a>
 
-            <a
-              href="https://www.linkedin.com/in/priyanshu-sonker-b1374a332/"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://www.linkedin.com/in/priyanshu-sonker-b1374a332/"
+               target="_blank" rel="noopener noreferrer">
               LinkedIn ↗
             </a>
 
@@ -575,19 +446,13 @@ function App() {
         </section>
       </main>
 
-      {/* FOOTER */}
-
       <footer>
         <span>© 2026 Priyanshu Sonker</span>
-
-        <span>
-          Designed with curiosity <b>✦</b> and code.
-        </span>
-
+        <span>Designed with curiosity <b>✦</b> and code.</span>
         <a href="#home">Back to top ↑</a>
       </footer>
     </>
   );
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+createRoot(document.getElementById("root")).render(<App/>);
