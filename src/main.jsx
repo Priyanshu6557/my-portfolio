@@ -38,7 +38,6 @@ const projects = [
     stack: ["React", "Vite", "JavaScript", "CSS3"],
     icon: "⌘",
     live: "https://my-portfolio-tau-ten-21.vercel.app/",
-    github: "https://github.com/Priyanshu6557/my-portfolio"
   }
 ];
 
