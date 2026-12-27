@@ -13,7 +13,7 @@ const skills = {
 const projects = [
   { name: "Hospital Connect", tag: "Healthcare Platform", desc: "A healthcare platform concept focused on making essential patient and hospital information easier to access.", stack: ["Web Development"], icon: "✚" },
   { name: "Language Translator", tag: "Web Utility", desc: "A browser-based translation interface built with core web technologies and a clean, simple user experience.", stack: ["HTML", "CSS", "JavaScript"], icon: "文" },
-  { name: "Personal Portfolio", tag: "Portfolio Website", desc: "A responsive portfolio website showcasing development skills, projects and learning journey.", stack: ["HTML", "CSS", "JavaScript"], icon: "⌘" }
+  { name: "Personal Portfolio", tag: "Portfolio Website", desc: "A responsive portfolio website showcasing development skills, projects and learning journey.", stack: ["React","Vite","JavaScript","CSS3","HTML5"], icon: "⌘" }
 ];
 
 const internshipProjects = [
